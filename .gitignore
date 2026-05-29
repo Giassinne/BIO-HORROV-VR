@@ -9,3 +9,14 @@ MemoryCaptures/
 
 *.apk
 *.aab
+
+.vscode/
+.utmp/
+
+*.csproj
+*.sln
+*.slnx
+
+*_BurstDebugInformation_DoNotShip/
+*BackUpThisFolder_ButDontShipItWithYourGame/
+GeneratedAssets/
